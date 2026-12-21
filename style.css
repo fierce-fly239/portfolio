@@ -641,6 +641,15 @@ img {
     display: inline;
 }
 
+.school-line {
+    display: block;
+    background-color: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 18px 26px;
+    margin: -14px 0 30px 0;
+}
+
 .degree summary .bar,
 .semester .bar {
     margin-top: 12px;
